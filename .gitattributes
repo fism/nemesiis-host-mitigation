@@ -1,0 +1,2 @@
+# Store PowerShell byte-exact (CRLF) so the published SHA-256 stays valid
+*.ps1 -text
